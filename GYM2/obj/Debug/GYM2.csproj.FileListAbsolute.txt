@@ -1,0 +1,8 @@
+C:\Users\MXM\source\repos\GYM2\GYM2\bin\Debug\GYM2.exe.config
+C:\Users\MXM\source\repos\GYM2\GYM2\bin\Debug\GYM2.exe
+C:\Users\MXM\source\repos\GYM2\GYM2\bin\Debug\GYM2.pdb
+C:\Users\MXM\source\repos\GYM2\GYM2\obj\Debug\GYM2.csproj.AssemblyReference.cache
+C:\Users\MXM\source\repos\GYM2\GYM2\obj\Debug\GYM2.csproj.SuggestedBindingRedirects.cache
+C:\Users\MXM\source\repos\GYM2\GYM2\obj\Debug\GYM2.csproj.CoreCompileInputs.cache
+C:\Users\MXM\source\repos\GYM2\GYM2\obj\Debug\GYM2.exe
+C:\Users\MXM\source\repos\GYM2\GYM2\obj\Debug\GYM2.pdb
